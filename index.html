@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FashionFusion - Online Clothing Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header Section -->
+    <header role="banner">
+        <div class="container">
+            <div class="top-header">
+                <a href="index.html" class="logo" aria-label="FashionFusion Home">FashionFusion</a>
+                <div class="search-bar">
+                    <form role="search" aria-label="Search products">
+                        <input type="text" id="search-input" placeholder="Search for products, brands and more..." aria-label="Search input">
+                        <button type="submit" aria-label="Search"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+                <div class="header-actions">
+                    <a href="#" id="login-btn" aria-label="Login or account"><i class="far fa-user" aria-hidden="true"></i> <span class="action-text">Account</span></a>
+                    <a href="#" id="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart" aria-hidden="true"></i> <span class="action-text">Wishlist</span></a>
+                    <a href="#" id="cart-button" aria-label="Shopping cart"><i class="fas fa-shopping-bag" aria-hidden="true"></i> <span class="action-text">Cart</span> <span class="cart-count" id="cart-count">0</span></a>
+                </div>
+            </div>
+        </div>
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="#men">Men</a></li>
+                    <li><a href="#women">Women</a></li>
+                    <li><a href="#kids">Kids</a></li>
+                    <li><a href="#accessories">Accessories</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+        <div class="container">
+            <h1 id="hero-heading">New Season Arrivals</h1>
+            <p>Discover the latest trends in fashion and upgrade your wardrobe with our exclusive collection</p>
+            <a href="#featured-products" class="btn btn--primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Categories Section -->
+        <section class="categories-section" aria-labelledby="categories-heading">
+            <div class="container">
+                <h2 id="categories-heading" class="section-title">Shop By Category</h2>
+                <div class="categories">
+                    <a href="#men" class="category-card" aria-label="Men's fashion">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Men's Fashion">
+                        <h3>Men</h3>
+                    </a>
+                    <a href="#women" class="category-card" aria-label="Women's fashion">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Women's Fashion">
+                        <h3>Women</h3>
+                    </a>
+                    <a href="#kids" class="category-card" aria-label="Kids fashion">
+                        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Kids Fashion">
+                        <h3>Kids</h3>
+                    </a>
+                    <a href="#accessories" class="category-card" aria-label="Accessories">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80" alt="Accessories">
+                        <h3>Accessories</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter and Sort Bar -->
+        <section class="filter-section" aria-labelledby="filter-heading">
+            <div class="container">
+                <h2 id="filter-heading" class="visually-hidden">Product Filters</h2>
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label for="category-filter" class="filter-label">Category:</label>
+                        <select id="category-filter" aria-label="Filter by category">
+                            <option value="all">All</option>
+                            <option value="men">Men</option>
+                            <option value="women">Women</option>
+                            <option value="accessories">Accessories</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="price-filter" class="filter-label">Price:</label>
+                        <select id="price-filter" aria-label="Filter by price">
+                            <option value="all">All</option>
+                            <option value="0-50">Under $50</option>
+                            <option value="50-100">$50 - $100</option>
+                            <option value="100+">Over $100</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="sort-by" class="filter-label">Sort By:</label>
+                        <select id="sort-by" aria-label="Sort products">
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="newest">Newest</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section id="featured-products" class="products-section" aria-labelledby="products-heading">
+            <div class="container">
+                <h2 id="products-heading" class="section-title">Featured Products</h2>
+                <div class="products" id="products-grid" role="list" aria-label="Product list">
+                    <!-- Products will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Authentication Modal -->
+    <div class="modal" id="auth-modal" role="dialog" aria-labelledby="auth-modal-title" aria-modal="true" hidden>
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content">
+            <button class="modal__close" aria-label="Close authentication modal">&times;</button>
+            <h2 id="auth-modal-title" class="modal__title">Account</h2>
+            <div class="auth-tabs">
+                <button class="auth-tab auth-tab--active" data-tab="login" aria-selected="true">Login</button>
+                <button class="auth-tab" data-tab="register" aria-selected="false">Register</button>
+            </div>
+            <form class="auth-form auth-form--active" id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <a href="#" class="forgot-password">Forgot Password?</a>
+                <button type="submit" class="btn btn--primary btn--full">Login</button>
+            </form>
+            <form class="auth-form" id="register-form">
+                <div class="form-group">
+                    <label for="register-name">Full Name</label>
+                    <input type="text" id="register-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-confirm">Confirm Password</label>
+                    <input type="password" id="register-confirm" required>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full">Create Account</button>
+            </form>
+            <div class="social-auth">
+                <p>Or login with</p>
+                <div class="social-buttons">
+                    <button class="social-btn" aria-label="Login with Google"><i class="fab fa-google" aria-hidden="true"></i></button>
+                    <button class="social-btn" aria-label="Login with Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></button>
+                    <button class="social-btn" aria-label="Login with Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="modal cart-modal" id="cart-modal" role="dialog" aria-labelledby="cart-modal-title" aria-modal="true" hidden>
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content cart-modal__content">
+            <div class="cart-modal__header">
+                <h2 id="cart-modal-title">Your Cart <span id="cart-count-text">(0)</span></h2>
+                <button class="modal__close" aria-label="Close cart modal">&times;</button>
+            </div>
+            <div class="cart-modal__body">
+                <div class="cart-items" id="cart-items" role="list" aria-label="Items in cart">
+                    <!-- Cart items will be dynamically loaded here -->
+                </div>
+                <div class="cart-empty" id="cart-empty">
+                    <p>Your cart is empty. Start shopping now! 😊</p>
+                </div>
+            </div>
+            <div class="cart-modal__footer">
+                <div class="cart-summary">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span id="cart-total">₹0.00</span>
+                    </div>
+                    <button class="btn btn--primary btn--full" id="checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal product-modal" id="product-modal" role="dialog" aria-labelledby="product-modal-title" aria-modal="true" hidden>
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content product-modal__content">
+            <button class="modal__close" aria-label="Close product details">&times;</button>
+            <div class="product-modal__body" id="product-modal-body">
+                <!-- Product details will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#men">Men</a></li>
+                        <li><a href="#women">Women</a></li>
+                        <li><a href="#kids">Kids</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Help</h3>
+                    <ul>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#shipping">Shipping</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#track-order">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li><a href="#our-story">Our Story</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><a href="mailto:support@fashionfusion.com">support@fashionfusion.com</a></li>
+                        <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+                        <li>
+                            <div class="social-buttons">
+                                <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                                <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                                <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                                <a href="#" class="social-btn" aria-label="Pinterest"><i class="fab fa-pinterest" aria-hidden="true"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2023 FashionFusion. All rights reserved.</p>
+                <p class="accessibility-statement"><a href="#accessibility">Accessibility Statement</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
